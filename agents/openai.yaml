@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票分析 / Stock Analysis"
+  short_description: "条件式股票选股、买卖时机、数据来源与风控分析助手。"
+  default_prompt: "Use $analyze-stocks 分析一只股票是否值得关注，并给出条件式买卖和风控计划。"
